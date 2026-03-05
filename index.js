@@ -11,9 +11,9 @@ const fighters = [
     power: "90%",
     speed: "80%",
     image:
-      "/images/sensei.jpg",
+      "images/sensei.jpg",
     video:
-      "/images/sinsei.MOV",
+      "images/sinsei.MOV",
   },
 
   {
@@ -25,9 +25,9 @@ const fighters = [
     power: "90%",
     speed: "80%",
     image:
-      "/images/azoz.jpg",
+      "images/azoz.jpg",
     video:
-      "/images/sisei.MOV",
+      "images/sisei.MOV",
   },
   {
     id: 3,
@@ -38,9 +38,9 @@ const fighters = [
     power: "90%",
     speed: "80%",
     image:
-      "/images/abodrat.jpg",
+      "images/abodrat.jpg",
     video:
-      "/images/abodrat.mp4",
+      "images/abodrat.mp4",
   },
   {
     id: 4,
@@ -51,9 +51,9 @@ const fighters = [
     power: "90%",
     speed: "80%",
     image:
-      "/images/husam.jpg",
+      "images/husam.jpg",
     video:
-      "/images/husam.mp4",
+      "images/husam.mp4",
   },
   {
     id: 5,
@@ -64,9 +64,9 @@ const fighters = [
     power: "90%",
     speed: "80%",
     image:
-      "/images/.jpg",
+      "images/.jpg",
     video:
-      "/images/.MOV",
+      "images/.MOV",
   },
     {
         id: 6,
@@ -77,9 +77,9 @@ const fighters = [
         power: "90%",
         speed: "80%",
         image:
-          "/images/photo_2026-03-02_01-32-24.jpg",
+          "images/photo_2026-03-02_01-32-24.jpg",
         video:
-          "/images/s.MOV",
+          "images/s.MOV",
       }
     ]
 ;
@@ -165,3 +165,4 @@ window.onclick = function (e) {
 };
 
 renderFighters();
+
